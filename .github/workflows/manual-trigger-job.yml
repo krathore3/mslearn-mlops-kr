@@ -1,5 +1,5 @@
 name: Manually trigger an Azure Machine Learning job
-
+# testing feature branch updates
 # on:
 #   workflow_dispatch:
 on:
